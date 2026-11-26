@@ -1,0 +1,20 @@
+# How Gregale runs this app. See https://gregale.dev/docs/releases
+hosting:
+  start: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+  health: /healthz
+
+# Runs before each new release takes traffic; a failure keeps the previous release serving.
+release:
+  command: python migrate.py
+
+# Creates the database on first deploy and binds it. The serving app gets DATABASE_URL;
+# only the release command receives MIGRATION_DATABASE_URL, allowing coordinated PITR rollbacks.
+databases:
+  - database: rollback-demo-db
+    env: DATABASE_URL
+    access: read_write
+    create:
+      postgres_major: 17
+  - database: rollback-demo-db
+    env: MIGRATION_DATABASE_URL
+    access: migration
