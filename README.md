@@ -1,5 +1,7 @@
 # Postgres Migration & Coordinated Rollback Demo (FastAPI + Gregale)
 
+[![Deploy on Gregale](https://gregale.dev/deploy-badge.svg)](https://gregale.dev/deploy?repo=https://github.com/gregale-dev/postgres-migration-rollback-demo)
+
 A FastAPI + managed PostgreSQL starter showing how
 [Gregale release migrations and database rollbacks](https://gregale.dev/features/database-rollbacks)
 work together cleanly:
