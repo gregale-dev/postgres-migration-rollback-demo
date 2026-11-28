@@ -70,6 +70,15 @@ gregale postgres restore rollback-demo-db \
   --switch rollback-demo
 ```
 
+## Guides
+
+On [gregale.dev](https://gregale.dev):
+
+- [Roll back a bad migration: code and database together](https://gregale.dev/articles/rollback-code-and-database)
+- [Test a migration on a copy of production Postgres that deletes itself](https://gregale.dev/articles/test-migration-postgres-branch-ttl)
+- [Host Django and Postgres with safe pre-traffic migrations and rollback](https://gregale.dev/articles/host-django-postgres-migrations-rollback)
+- [PaaS release rollbacks and PostgreSQL migration recovery compared across 8 platforms](https://gregale.dev/research/paas-rollback-and-migration-recovery-matrix-2026-11-26)
+
 ## License
 
 MIT — see [LICENSE](./LICENSE).
