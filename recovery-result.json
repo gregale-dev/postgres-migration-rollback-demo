@@ -1,0 +1,38 @@
+{
+  "postgresql": "16.15",
+  "target": "before_drop",
+  "base_backup": [
+    {
+      "id": 1,
+      "cents": 1200,
+      "note": "front desk"
+    }
+  ],
+  "before_migration": [
+    {
+      "id": 1,
+      "cents": 1200,
+      "note": "side door"
+    }
+  ],
+  "old_query_sqlstate": "42703",
+  "original_after_adding_column": [
+    {
+      "id": 1,
+      "cents": 1200,
+      "note": null
+    },
+    {
+      "id": 2,
+      "cents": 750,
+      "note": null
+    }
+  ],
+  "restored_copy": [
+    {
+      "id": 1,
+      "cents": 1200,
+      "note": "side door"
+    }
+  ]
+}
